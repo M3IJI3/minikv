@@ -33,6 +33,7 @@ namespace minikv {
     // ============ 创建新节点 ============
     template<typename Key, typename Value>
     SkipListNode<Key, Value>* SkipList<Key, Value>::NewNode(const Key& key, const Value& value, int level) {
+        // 每个节点默认需要的内存大小
         size_t size = sizeof(SkipListNode<Key, Value>) +
                       sizeof(std::atomic<SkipListNode<Key, Value>*>) * (level - 1);
 
