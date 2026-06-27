@@ -8,7 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/major/Desktop/minikv/test/test_slice.cpp" "CMakeFiles/minikv_test.dir/test/test_slice.cpp.o" "gcc" "CMakeFiles/minikv_test.dir/test/test_slice.cpp.o.d"
+  "/Users/major/Desktop/minikv/src/skiplist.cpp" "CMakeFiles/minikv_test.dir/src/skiplist.cpp.o" "gcc" "CMakeFiles/minikv_test.dir/src/skiplist.cpp.o.d"
+  "/Users/major/Desktop/minikv/test/test_skiplist.cpp" "CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o" "gcc" "CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

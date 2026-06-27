@@ -1,1 +1,1 @@
-/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/minikv_test.dir/test/test_slice.cpp.o -o minikv_test
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o CMakeFiles/minikv_test.dir/src/skiplist.cpp.o -o minikv_test

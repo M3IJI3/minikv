@@ -72,31 +72,47 @@ include CMakeFiles/minikv_test.dir/flags.make
 CMakeFiles/minikv_test.dir/codegen:
 .PHONY : CMakeFiles/minikv_test.dir/codegen
 
-CMakeFiles/minikv_test.dir/test/test_slice.cpp.o: CMakeFiles/minikv_test.dir/flags.make
-CMakeFiles/minikv_test.dir/test/test_slice.cpp.o: /Users/major/Desktop/minikv/test/test_slice.cpp
-CMakeFiles/minikv_test.dir/test/test_slice.cpp.o: CMakeFiles/minikv_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/minikv_test.dir/test/test_slice.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/minikv_test.dir/test/test_slice.cpp.o -MF CMakeFiles/minikv_test.dir/test/test_slice.cpp.o.d -o CMakeFiles/minikv_test.dir/test/test_slice.cpp.o -c /Users/major/Desktop/minikv/test/test_slice.cpp
+CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o: CMakeFiles/minikv_test.dir/flags.make
+CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o: /Users/major/Desktop/minikv/test/test_skiplist.cpp
+CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o: CMakeFiles/minikv_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o -MF CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o.d -o CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o -c /Users/major/Desktop/minikv/test/test_skiplist.cpp
 
-CMakeFiles/minikv_test.dir/test/test_slice.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/minikv_test.dir/test/test_slice.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/major/Desktop/minikv/test/test_slice.cpp > CMakeFiles/minikv_test.dir/test/test_slice.cpp.i
+CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/major/Desktop/minikv/test/test_skiplist.cpp > CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.i
 
-CMakeFiles/minikv_test.dir/test/test_slice.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/minikv_test.dir/test/test_slice.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/major/Desktop/minikv/test/test_slice.cpp -o CMakeFiles/minikv_test.dir/test/test_slice.cpp.s
+CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/major/Desktop/minikv/test/test_skiplist.cpp -o CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.s
+
+CMakeFiles/minikv_test.dir/src/skiplist.cpp.o: CMakeFiles/minikv_test.dir/flags.make
+CMakeFiles/minikv_test.dir/src/skiplist.cpp.o: /Users/major/Desktop/minikv/src/skiplist.cpp
+CMakeFiles/minikv_test.dir/src/skiplist.cpp.o: CMakeFiles/minikv_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/minikv_test.dir/src/skiplist.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/minikv_test.dir/src/skiplist.cpp.o -MF CMakeFiles/minikv_test.dir/src/skiplist.cpp.o.d -o CMakeFiles/minikv_test.dir/src/skiplist.cpp.o -c /Users/major/Desktop/minikv/src/skiplist.cpp
+
+CMakeFiles/minikv_test.dir/src/skiplist.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/minikv_test.dir/src/skiplist.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/major/Desktop/minikv/src/skiplist.cpp > CMakeFiles/minikv_test.dir/src/skiplist.cpp.i
+
+CMakeFiles/minikv_test.dir/src/skiplist.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/minikv_test.dir/src/skiplist.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/major/Desktop/minikv/src/skiplist.cpp -o CMakeFiles/minikv_test.dir/src/skiplist.cpp.s
 
 # Object files for target minikv_test
 minikv_test_OBJECTS = \
-"CMakeFiles/minikv_test.dir/test/test_slice.cpp.o"
+"CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o" \
+"CMakeFiles/minikv_test.dir/src/skiplist.cpp.o"
 
 # External object files for target minikv_test
 minikv_test_EXTERNAL_OBJECTS =
 
-minikv_test: CMakeFiles/minikv_test.dir/test/test_slice.cpp.o
+minikv_test: CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o
+minikv_test: CMakeFiles/minikv_test.dir/src/skiplist.cpp.o
 minikv_test: CMakeFiles/minikv_test.dir/build.make
 minikv_test: CMakeFiles/minikv_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable minikv_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable minikv_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/minikv_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

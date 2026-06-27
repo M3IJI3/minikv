@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/minikv_test.dir/test/test_slice.cpp.o"
-  "CMakeFiles/minikv_test.dir/test/test_slice.cpp.o.d"
+  "CMakeFiles/minikv_test.dir/src/skiplist.cpp.o"
+  "CMakeFiles/minikv_test.dir/src/skiplist.cpp.o.d"
+  "CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o"
+  "CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o.d"
   "minikv_test"
   "minikv_test.pdb"
 )

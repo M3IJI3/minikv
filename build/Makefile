@@ -129,29 +129,53 @@ minikv_test/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/build
 .PHONY : minikv_test/fast
 
-test/test_slice.o: test/test_slice.cpp.o
-.PHONY : test/test_slice.o
+src/skiplist.o: src/skiplist.cpp.o
+.PHONY : src/skiplist.o
 
 # target to build an object file
-test/test_slice.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_slice.cpp.o
-.PHONY : test/test_slice.cpp.o
+src/skiplist.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/src/skiplist.cpp.o
+.PHONY : src/skiplist.cpp.o
 
-test/test_slice.i: test/test_slice.cpp.i
-.PHONY : test/test_slice.i
+src/skiplist.i: src/skiplist.cpp.i
+.PHONY : src/skiplist.i
 
 # target to preprocess a source file
-test/test_slice.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_slice.cpp.i
-.PHONY : test/test_slice.cpp.i
+src/skiplist.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/src/skiplist.cpp.i
+.PHONY : src/skiplist.cpp.i
 
-test/test_slice.s: test/test_slice.cpp.s
-.PHONY : test/test_slice.s
+src/skiplist.s: src/skiplist.cpp.s
+.PHONY : src/skiplist.s
 
 # target to generate assembly for a file
-test/test_slice.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_slice.cpp.s
-.PHONY : test/test_slice.cpp.s
+src/skiplist.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/src/skiplist.cpp.s
+.PHONY : src/skiplist.cpp.s
+
+test/test_skiplist.o: test/test_skiplist.cpp.o
+.PHONY : test/test_skiplist.o
+
+# target to build an object file
+test/test_skiplist.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.o
+.PHONY : test/test_skiplist.cpp.o
+
+test/test_skiplist.i: test/test_skiplist.cpp.i
+.PHONY : test/test_skiplist.i
+
+# target to preprocess a source file
+test/test_skiplist.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.i
+.PHONY : test/test_skiplist.cpp.i
+
+test/test_skiplist.s: test/test_skiplist.cpp.s
+.PHONY : test/test_skiplist.s
+
+# target to generate assembly for a file
+test/test_skiplist.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/test/test_skiplist.cpp.s
+.PHONY : test/test_skiplist.cpp.s
 
 # Help Target
 help:
@@ -162,9 +186,12 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... minikv_test"
-	@echo "... test/test_slice.o"
-	@echo "... test/test_slice.i"
-	@echo "... test/test_slice.s"
+	@echo "... src/skiplist.o"
+	@echo "... src/skiplist.i"
+	@echo "... src/skiplist.s"
+	@echo "... test/test_skiplist.o"
+	@echo "... test/test_skiplist.i"
+	@echo "... test/test_skiplist.s"
 .PHONY : help
 
 
