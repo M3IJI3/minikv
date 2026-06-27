@@ -1,3 +1,4 @@
-/Users/major/Desktop/minikv/build/CMakeFiles/minikv_test.dir
+/Users/major/Desktop/minikv/build/CMakeFiles/test_skiplist.dir
+/Users/major/Desktop/minikv/build/CMakeFiles/test_wal.dir
 /Users/major/Desktop/minikv/build/CMakeFiles/edit_cache.dir
 /Users/major/Desktop/minikv/build/CMakeFiles/rebuild_cache.dir

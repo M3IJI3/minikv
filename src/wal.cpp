@@ -92,13 +92,6 @@ namespace minikv {
 
         // 刷盘
         file_.flush();
-
-        // 调试信息
-        std::cout << "[WAL Write] type=" << (int)type
-                  << " key_len=" << key_len
-                  << " value_len=" << value_len
-                  << " crc=" << crc
-                  << " total_size=" << total_size << std::endl;
     }
 
     // ============ WALReader ============
@@ -198,8 +191,6 @@ namespace minikv {
         uint32_t calc_crc = CRC32(buffer.data(), data_size);
 
         if (calc_crc != stored_crc) {
-            std::cout << "[WAL Read] CRC mismatch! stored=" << stored_crc
-                      << " calc=" << calc_crc << std::endl;
             return false;
         }
 

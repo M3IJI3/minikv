@@ -63,11 +63,13 @@ CMAKE_BINARY_DIR = /Users/major/Desktop/minikv/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/minikv_test.dir/all
+all: CMakeFiles/test_skiplist.dir/all
+all: CMakeFiles/test_wal.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
-codegen: CMakeFiles/minikv_test.dir/codegen
+codegen: CMakeFiles/test_skiplist.dir/codegen
+codegen: CMakeFiles/test_wal.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -75,40 +77,73 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/minikv_test.dir/clean
+clean: CMakeFiles/test_skiplist.dir/clean
+clean: CMakeFiles/test_wal.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/minikv_test.dir
+# Target rules for target CMakeFiles/test_skiplist.dir
 
 # All Build rule for target.
-CMakeFiles/minikv_test.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Built target minikv_test"
-.PHONY : CMakeFiles/minikv_test.dir/all
+CMakeFiles/test_skiplist.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Built target test_skiplist"
+.PHONY : CMakeFiles/test_skiplist.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/minikv_test.dir/rule: cmake_check_build_system
+CMakeFiles/test_skiplist.dir/rule: cmake_check_build_system
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 3
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/minikv_test.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_skiplist.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 0
-.PHONY : CMakeFiles/minikv_test.dir/rule
+.PHONY : CMakeFiles/test_skiplist.dir/rule
 
 # Convenience name for target.
-minikv_test: CMakeFiles/minikv_test.dir/rule
-.PHONY : minikv_test
+test_skiplist: CMakeFiles/test_skiplist.dir/rule
+.PHONY : test_skiplist
 
 # codegen rule for target.
-CMakeFiles/minikv_test.dir/codegen:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target minikv_test"
-.PHONY : CMakeFiles/minikv_test.dir/codegen
+CMakeFiles/test_skiplist.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target test_skiplist"
+.PHONY : CMakeFiles/test_skiplist.dir/codegen
 
 # clean rule for target.
-CMakeFiles/minikv_test.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/minikv_test.dir/build.make CMakeFiles/minikv_test.dir/clean
-.PHONY : CMakeFiles/minikv_test.dir/clean
+CMakeFiles/test_skiplist.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/clean
+.PHONY : CMakeFiles/test_skiplist.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/test_wal.dir
+
+# All Build rule for target.
+CMakeFiles/test_wal.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=4,5,6 "Built target test_wal"
+.PHONY : CMakeFiles/test_wal.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/test_wal.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_wal.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 0
+.PHONY : CMakeFiles/test_wal.dir/rule
+
+# Convenience name for target.
+test_wal: CMakeFiles/test_wal.dir/rule
+.PHONY : test_wal
+
+# codegen rule for target.
+CMakeFiles/test_wal.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=4,5,6 "Finished codegen for target test_wal"
+.PHONY : CMakeFiles/test_wal.dir/codegen
+
+# clean rule for target.
+CMakeFiles/test_wal.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/clean
+.PHONY : CMakeFiles/test_wal.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

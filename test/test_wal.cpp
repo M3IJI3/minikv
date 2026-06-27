@@ -4,7 +4,6 @@
 #include "minikv/wal.h"
 #include "minikv/slice.h"
 #include <iostream>
-#include <iomanip>
 #include <cstdio>  // for std::remove
 #include <map>
 
@@ -40,15 +39,6 @@ int main() {
     }  // writer 析构，文件自动关闭
 
     std::cout << "日志已写入 " << test_file << std::endl;
-
-    // 检查文件是否存在
-    std::ifstream check(test_file);
-    if (check.good()) {
-        std::cout << "文件存在，大小: " << check.tellg() << std::endl;
-    } else {
-        std::cout << "文件不存在！" << std::endl;
-    }
-    check.close();
 
     // ============ 测试2：读取日志 ============
     std::cout << "\n[测试2] 读取日志（恢复数据）" << std::endl;
