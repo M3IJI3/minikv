@@ -142,6 +142,33 @@ test_wal/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/build
 .PHONY : test_wal/fast
 
+src/db.o: src/db.cpp.o
+.PHONY : src/db.o
+
+# target to build an object file
+src/db.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/src/db.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/src/db.cpp.o
+.PHONY : src/db.cpp.o
+
+src/db.i: src/db.cpp.i
+.PHONY : src/db.i
+
+# target to preprocess a source file
+src/db.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/src/db.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/src/db.cpp.i
+.PHONY : src/db.cpp.i
+
+src/db.s: src/db.cpp.s
+.PHONY : src/db.s
+
+# target to generate assembly for a file
+src/db.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/src/db.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/src/db.cpp.s
+.PHONY : src/db.cpp.s
+
 src/skiplist.o: src/skiplist.cpp.o
 .PHONY : src/skiplist.o
 
@@ -248,6 +275,9 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... test_skiplist"
 	@echo "... test_wal"
+	@echo "... src/db.o"
+	@echo "... src/db.i"
+	@echo "... src/db.s"
 	@echo "... src/skiplist.o"
 	@echo "... src/skiplist.i"
 	@echo "... src/skiplist.s"

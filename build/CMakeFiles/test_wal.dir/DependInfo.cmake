@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/major/Desktop/minikv/src/db.cpp" "CMakeFiles/test_wal.dir/src/db.cpp.o" "gcc" "CMakeFiles/test_wal.dir/src/db.cpp.o.d"
   "/Users/major/Desktop/minikv/src/wal.cpp" "CMakeFiles/test_wal.dir/src/wal.cpp.o" "gcc" "CMakeFiles/test_wal.dir/src/wal.cpp.o.d"
   "/Users/major/Desktop/minikv/test/test_wal.cpp" "CMakeFiles/test_wal.dir/test/test_wal.cpp.o" "gcc" "CMakeFiles/test_wal.dir/test/test_wal.cpp.o.d"
   )

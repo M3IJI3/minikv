@@ -88,12 +88,12 @@ clean: CMakeFiles/test_wal.dir/clean
 CMakeFiles/test_skiplist.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Built target test_skiplist"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3,4 "Built target test_skiplist"
 .PHONY : CMakeFiles/test_skiplist.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_skiplist.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_skiplist.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_skiplist.dir/rule
@@ -105,7 +105,7 @@ test_skiplist: CMakeFiles/test_skiplist.dir/rule
 # codegen rule for target.
 CMakeFiles/test_skiplist.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_skiplist.dir/build.make CMakeFiles/test_skiplist.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3 "Finished codegen for target test_skiplist"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target test_skiplist"
 .PHONY : CMakeFiles/test_skiplist.dir/codegen
 
 # clean rule for target.
@@ -120,12 +120,12 @@ CMakeFiles/test_skiplist.dir/clean:
 CMakeFiles/test_wal.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=4,5,6 "Built target test_wal"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=5,6,7,8 "Built target test_wal"
 .PHONY : CMakeFiles/test_wal.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/test_wal.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 3
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/test_wal.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /Users/major/Desktop/minikv/build/CMakeFiles 0
 .PHONY : CMakeFiles/test_wal.dir/rule
@@ -137,7 +137,7 @@ test_wal: CMakeFiles/test_wal.dir/rule
 # codegen rule for target.
 CMakeFiles/test_wal.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_wal.dir/build.make CMakeFiles/test_wal.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=4,5,6 "Finished codegen for target test_wal"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/major/Desktop/minikv/build/CMakeFiles --progress-num=5,6,7,8 "Finished codegen for target test_wal"
 .PHONY : CMakeFiles/test_wal.dir/codegen
 
 # clean rule for target.

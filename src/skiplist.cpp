@@ -1,6 +1,7 @@
 //
 // Created by Jie Mei on 2026-06-26.
 //
+#include "minikv/slice.h"
 #include "minikv/skiplist.h"
 #include <cstring>
 #include <iostream>
@@ -176,4 +177,6 @@ namespace minikv {
 
     // ============ 显式实例化（暂时先注释掉） ============
     template class minikv::SkipList<int, int>;
+    template class minikv::SkipList<Slice, Slice>;
+    template class minikv::SkipList<std::string, std::string>;
 }

@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/test_wal.dir/src/db.cpp.o"
+  "CMakeFiles/test_wal.dir/src/db.cpp.o.d"
   "CMakeFiles/test_wal.dir/src/wal.cpp.o"
   "CMakeFiles/test_wal.dir/src/wal.cpp.o.d"
   "CMakeFiles/test_wal.dir/test/test_wal.cpp.o"

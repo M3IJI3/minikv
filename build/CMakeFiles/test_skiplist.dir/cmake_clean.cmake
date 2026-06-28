@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/test_skiplist.dir/src/db.cpp.o"
+  "CMakeFiles/test_skiplist.dir/src/db.cpp.o.d"
   "CMakeFiles/test_skiplist.dir/src/skiplist.cpp.o"
   "CMakeFiles/test_skiplist.dir/src/skiplist.cpp.o.d"
   "CMakeFiles/test_skiplist.dir/test/test_skiplist.cpp.o"

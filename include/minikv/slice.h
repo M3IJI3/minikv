@@ -39,6 +39,37 @@ namespace minikv {
         // 转为 std::string (会拷贝数据)
         std::string ToString() const { return std::string(data_, size_); }
 
+        // 比较运算符
+        bool operator==(const Slice& other) const {
+            if (size_ != other.size_) return false;
+            return memcmp(data_, other.data_, size_) == 0;
+        }
+
+        bool operator!=(const Slice& other) const {
+            return !(*this == other);
+        }
+
+        bool operator<(const Slice& other) const {
+            size_t min_len = (size_ < other.size_) ? size_ : other.size_;
+            int cmp = memcmp(data_, other.data_, min_len);
+            if (cmp == 0) {
+                return size_ < other.size_;
+            }
+            return cmp < 0;
+        }
+
+        bool operator>(const Slice& other) const {
+            return other < *this;
+        }
+
+        bool operator<=(const Slice& other) const {
+            return !(*this > other);
+        }
+
+        bool operator>=(const Slice& other) const {
+            return !(*this < other);
+        }
+
     private:
         const char* data_;  // 数据的起始位置, 指向第一个元素 (不拥有所有权)
         size_t size_;       // 数据长度
