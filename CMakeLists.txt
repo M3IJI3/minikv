@@ -23,8 +23,15 @@ add_executable(test_db
         src/db.cpp
         src/wal.cpp
         src/skiplist.cpp
+        test/test_sstable.cpp
+)
+
+add_executable(test_sstable
+        test/test_sstable.cpp
+        src/sstable.cpp
 )
 
 target_include_directories(test_skiplist PRIVATE include)
 target_include_directories(test_wal PRIVATE include)
 target_include_directories(test_db PRIVATE include)
+target_include_directories(test_sstable PRIVATE include)
